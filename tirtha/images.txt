@@ -1,0 +1,167 @@
+001-badrinath.jpg
+Badrinath Temple in Uttarakhand, colorful temple facade with snow peaks of Himalayas behind,
+Alaknanda river in front, morning light, pilgrims in distance, photorealistic, no text
+
+002-kedarnath.jpg
+Kedarnath Temple in Uttarakhand, grey stone Himalayan shrine beneath dramatic snow-covered peaks,
+Mandakini valley mist, distant pilgrims on stone path, calm dawn light, photorealistic, no text
+
+003-gangotri-yamunotri.jpg
+White stone Gangotri Temple along the rocky Bhagirathi river in Uttarakhand Himalayas,
+steep forested slopes and snowy peaks behind, crisp morning sun, photorealistic, no text
+
+004-amarnath.jpg
+Natural high-altitude mountain cave entrance in Kashmir Himalayas surrounded by snow patches,
+rocky trail leading into shadowy cavern, cold morning light, pilgrims far below, photorealistic, no text
+
+005-vaishnodevi.jpg
+Steep Trikuta mountain hillside path in Jammu illuminated softly at dusk leading toward a cave shrine,
+pine slopes and distant valley lights, calm evening atmosphere, photorealistic, no text
+
+006-haridwar-rishikesh.jpg
+Har Ki Pauri ghat on the Ganga river in Haridwar at sunset, glowing floating oil lamps across the water,
+historic steps and temple spires behind, warm golden reflection, photorealistic, no text
+
+007-kailash-mansarovar.jpg
+Mount Kailash rising in silver snow above the vast Tibetan plateau with crystal blue Lake Manasarovar in foreground,
+empty quiet shoreline, clear high-altitude sky, photorealistic, no text
+
+008-kashi-vishwanath.jpg
+Ancient stone ghats of Varanasi along the wide Ganga river at sunrise, golden temple spires rising behind narrow lanes,
+wooden boats drifting quietly on glassy water, warm mist, photorealistic, no text
+
+009-ayodhya.jpg
+Peaceful stone ghats along the Sarayu river in Ayodhya at golden hour, traditional temple domes silhouetted against warm sky,
+rows of small oil lamps along steps, photorealistic, no text
+
+010-mathura-vrindavan.jpg
+Ancient riverside ghats of Mathura and Vrindavan on the Yamuna at dusk, carved sandstone temple towers reflecting in calm water,
+soft twilight sky, wooden boats near shore, photorealistic, no text
+
+011-dwarka.jpg
+Five-storied sandstone Dwarkadhish Temple in Gujarat rising near the meeting of Gomati river and Arabian Sea,
+tall triangular flag fluttering in coastal breeze, soft evening light, photorealistic, no text
+
+012-puri-jagannath.jpg
+Soaring Kalinga-style spire of Jagannath Temple in Puri Odisha viewed from wide courtyard street,
+carved stone walls, bright sky near the Bay of Bengal coast, distant devotees, photorealistic, no text
+
+013-kanchipuram.jpg
+Towering carved Dravidian temple gopuram of Kanchipuram in Tamil Nadu framed by palm trees and stone courtyard,
+early morning golden light, calm atmosphere, photorealistic, no text
+
+014-ujjain-prayagraj.jpg
+Wide confluence of two rivers at Prayagraj at sunrise with soft golden mist,
+small wooden boats gathered near sandy banks, tranquil dawn sky, photorealistic, no text
+
+015-somnath-nageshwar.jpg
+Grand sandstone Somnath Temple on the Gujarat coast with Arabian Sea waves rolling against the seawall,
+warm late afternoon light, dramatic clouds, photorealistic, no text
+
+016-mallikarjuna-bhimashankar.jpg
+Hilltop Dravidian temple complex overlooking the green Krishna river valley at Srisailam in Andhra Pradesh,
+misty forested ridges stretching into the distance, morning light, photorealistic, no text
+
+017-mahakal-omkareshwar.jpg
+Sacred island shrine rising along the winding green Narmada river at Omkareshwar in Madhya Pradesh,
+steep stone ghats, boats crossing calm water, soft sunlight, photorealistic, no text
+
+018-vaidyanath-rameshwaram.jpg
+Traditional cluster of curved stone temple spires at Deoghar surrounded by morning mist and courtyard walls,
+soft golden sunlight, distant pilgrims in white and saffron, photorealistic, no text
+
+019-tryambakeshwar-grishneshwar.jpg
+Dark basalt Nagara-style temple of Tryambakeshwar nestled below green Brahmagiri hill in Maharashtra,
+monsoon clouds drifting overhead, wet stone courtyard, photorealistic, no text
+
+020-kedar-vishweshwar.jpg
+Panoramic misty morning view over traditional North Indian stone temple spires beside a sacred river,
+serene pale blue sky, distant birds in flight, photorealistic, no text
+
+021-kamakhya.jpg
+Distinctive beehive-domed Kamakhya Temple perched on green Nilachal hill above the wide Brahmaputra river in Assam,
+soft monsoon clouds and golden daylight, photorealistic, no text
+
+022-kalighat-dakshineswar.jpg
+Nine-spired Navaratna Dakshineswar Temple beside the calm Hooghly river in Kolkata at sunset,
+historic brick ghat steps and glowing reflection on water, photorealistic, no text
+
+023-tarapith.jpg
+Traditional Bengali terracotta-and-red temple courtyard near the Dwarka river in Birbhum at dusk,
+warm lantern light and quiet evening sky, photorealistic, no text
+
+024-jwalamukhi-chintpurni.jpg
+Traditional hill temple with golden domed roofs nestled inside green Kangra hills of Himachal Pradesh,
+soft morning haze across mountain ridges, photorealistic, no text
+
+025-kanyakumari.jpg
+Southernmost rocky coastline of Kanyakumari where three seas meet at sunrise,
+distant island memorial silhouette against glowing orange horizon, gentle ocean waves, photorealistic, no text
+
+026-meenakshi-madurai.jpg
+Soaring colorful sculpted gopurams of Meenakshi Temple rising above Madurai in Tamil Nadu,
+clear blue dusk sky, temple courtyard illuminated softly, photorealistic, no text
+
+027-shakti-peethas.jpg
+Serene stone hilltop Goddess shrine overlooking misty green valleys in India at dawn,
+red cloth flags fluttering gently in mountain breeze, photorealistic, no text
+
+028-tirupati-balaji.jpg
+Golden-domed Dravidian temple nestled amid lush green Tirumala hills in Andhra Pradesh,
+mist rolling over distant forested peaks, warm morning light, photorealistic, no text
+
+029-rameshwaram-dhanushkodi.jpg
+Grand carved stone pillared corridor of Ramanathaswami Temple in Rameshwaram with soft sunlight streaming through columns,
+symmetrical perspective, quiet reverent atmosphere, photorealistic, no text
+
+030-brihadeeswarar.jpg
+Massive golden-granite Chola vimana tower of Brihadeeswarar Temple in Thanjavur rising into clear evening sky,
+wide stone courtyard with long shadows, photorealistic, no text
+
+031-sabarimala.jpg
+Forested Western Ghats hills surrounding the Pampa river valley in Kerala at misty dawn,
+winding stone path leading upward through dense green canopy, photorealistic, no text
+
+032-guruvayur.jpg
+Traditional Kerala tiled-roof temple courtyard lit by hundreds of brass oil lamps at dusk,
+warm golden glow against twilight blue sky, photorealistic, no text
+
+033-hampi-virupaksha.jpg
+Ancient Virupaksha Temple gopuram rising above giant granite boulders along the Tungabhadra river in Hampi,
+warm sunrise glow across historic stone ruins, photorealistic, no text
+
+034-nabadwip-mayapur.jpg
+Peaceful wide Bhagirathi river at dawn in Nabadwip and Mayapur with distant white temple domes rising from green palms,
+calm glassy water reflecting pale sky, photorealistic, no text
+
+035-tarakeswar-bakreshwar.jpg
+Historic Bengali atchala Shiva temple courtyard in rural Hooghly surrounded by trees and morning sunlight,
+traditional plaster arches and serene pond reflection, photorealistic, no text
+
+036-gangasagar.jpg
+Wide sandy estuary beach at Gangasagar Island where the Ganga meets the Bay of Bengal at sunrise,
+soft golden mist over rolling waves, distant silhouettes of bathers, photorealistic, no text
+
+037-belur-math.jpg
+Serene sand-toned stone temple of Belur Math framed by manicured green lawns along the Hooghly river in Kolkata,
+calm evening reflection, soft twilight sky, photorealistic, no text
+
+038-bengal-peethas.jpg
+Quiet rural village pond and small white-and-terracotta Bengali shrine framed by coconut palms and banyan trees,
+soft morning mist and peaceful countryside light, photorealistic, no text
+
+039-kumbh-mela.jpg
+Vast aerial view of sandy riverbanks at Prayagraj glowing with morning mist and distant white pilgrim tents,
+calm blue river winding toward horizon, peaceful dawn light, photorealistic, no text
+
+040-chardham-yatra.jpg
+Sweeping Himalayan mountain valley trail overlooking a sparkling glacial river under crisp blue sky,
+white prayer flags fluttering on a distant ridge, photorealistic, no text
+
+041-pilgrimage-conduct.jpg
+Quiet stone river steps at dawn with a single brass water vessel and scattered marigold petals beside clear flowing water,
+soft warm morning sunlight, photorealistic, no text
+
+042-essence-of-pilgrimage.jpg
+Tranquil sunrise over a wide sacred Indian river reflecting mountains and sky in stillness,
+gentle morning haze, deep peaceful atmosphere, photorealistic, no text
