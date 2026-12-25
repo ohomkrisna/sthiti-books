@@ -2,6 +2,7 @@ name: Unzip books
 on:
   push:
     paths: ['*.zip']
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
