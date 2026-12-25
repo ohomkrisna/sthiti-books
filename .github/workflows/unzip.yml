@@ -10,29 +10,44 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          for z in *.zip; do
-            mkdir -p tmp
-            unzip -o "$z" -d tmp
-            inner=$(find tmp -mindepth 1 -maxdepth 1)
-            if [ $(echo "$inner" | wc -l) -eq 1 ] && [ -d "$inner" ]; then
-              mkdir tmp2 && cp -r "$inner"/. tmp2/
-              rm -rf tmp && mv tmp2 tmp
-            fi
-            for inner_zip in tmp/*.zip; do
-              [ -e "$inner_zip" ] || continue
-              name=$(basename "$inner_zip" .zip | tr '_' '-')
-              mkdir -p "tmp/$name"
-              unzip -o "$inner_zip" -d "tmp/$name"
-              rm "$inner_zip"
-              sub=$(find "tmp/$name" -mindepth 1 -maxdepth 1)
-              if [ $(echo "$sub" | wc -l) -eq 1 ] && [ -d "$sub" ]; then
-                cp -r "$sub"/. "tmp/$name"/
-                rm -rf "$sub"
-              fi
-            done
-            cp -r tmp/. ./
-            rm -rf tmp "$z"
-          done
+          python3 - << 'PY'
+          import zipfile, pathlib, shutil
+
+          root = pathlib.Path('.')
+          tmp = pathlib.Path('tmp_extract')
+          tmp.mkdir(exist_ok=True)
+
+          for z in list(root.glob('*.zip')):
+              with zipfile.ZipFile(z) as f:
+                  f.extractall(tmp)
+              z.unlink()
+
+          inner_zips = list(tmp.rglob('*.zip'))
+
+          if inner_zips:
+              for z in inner_zips:
+                  name = z.stem.replace('_', '-').replace(' ', '-')
+                  dest = root / name
+                  dest.mkdir(exist_ok=True)
+                  with zipfile.ZipFile(z) as f:
+                      f.extractall(dest)
+                  items = list(dest.iterdir())
+                  if len(items) == 1 and items[0].is_dir():
+                      for p in list(items[0].iterdir()):
+                          shutil.move(str(p), str(dest / p.name))
+                      items[0].rmdir()
+              shutil.rmtree(tmp)
+          else:
+              items = list(tmp.iterdir())
+              if len(items) == 1 and items[0].is_dir():
+                  items = list(items[0].iterdir())
+              for p in items:
+                  target = root / p.name.replace('_', '-')
+                  if target.exists():
+                      shutil.rmtree(target)
+                  shutil.move(str(p), str(target))
+              shutil.rmtree(tmp)
+          PY
           git config user.name "github-actions"
           git config user.email "actions@github.com"
           git add -A
