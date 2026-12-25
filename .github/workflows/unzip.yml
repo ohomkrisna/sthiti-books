@@ -1,0 +1,40 @@
+name: Unzip books
+on:
+  push:
+    paths: ['*.zip']
+permissions:
+  contents: write
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for z in *.zip; do
+            mkdir -p tmp
+            unzip -o "$z" -d tmp
+            inner=$(find tmp -mindepth 1 -maxdepth 1)
+            if [ $(echo "$inner" | wc -l) -eq 1 ] && [ -d "$inner" ]; then
+              mkdir tmp2 && cp -r "$inner"/. tmp2/
+              rm -rf tmp && mv tmp2 tmp
+            fi
+            for inner_zip in tmp/*.zip; do
+              [ -e "$inner_zip" ] || continue
+              name=$(basename "$inner_zip" .zip | tr '_' '-')
+              mkdir -p "tmp/$name"
+              unzip -o "$inner_zip" -d "tmp/$name"
+              rm "$inner_zip"
+              sub=$(find "tmp/$name" -mindepth 1 -maxdepth 1)
+              if [ $(echo "$sub" | wc -l) -eq 1 ] && [ -d "$sub" ]; then
+                cp -r "$sub"/. "tmp/$name"/
+                rm -rf "$sub"
+              fi
+            done
+            cp -r tmp/. ./
+            rm -rf tmp "$z"
+          done
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add -A
+          git commit -m "Unzip books" || exit 0
+          git push
