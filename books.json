@@ -1,0 +1,20 @@
+[
+  {"id":"gita","title_bn":"শ্রীমদ্ভগবদ্গীতা","title_hi":"श्रीमद्भगवद्गीता","title_en":"Srimad Bhagavad Gita","chapters":18,"languages":["bn","hi","en"],"cover":"gita/cover.jpg","version":1},
+  {"id":"ramayana","title_bn":"রামায়ণ","title_hi":"रामायण","title_en":"Ramayana","chapters":0,"languages":["bn","hi","en"],"cover":"ramayana/cover.jpg","version":1},
+  {"id":"mahabharata","title_bn":"মহাভারত","title_hi":"महाभारत","title_en":"Mahabharata","chapters":0,"languages":["bn","hi","en"],"cover":"mahabharata/cover.jpg","version":1},
+  {"id":"bhagavata","title_bn":"শ্রীমদ্ভাগবত","title_hi":"श्रीमद्भागवत","title_en":"Srimad Bhagavatam","chapters":0,"languages":["bn","hi","en"],"cover":"bhagavata/cover.jpg","version":1},
+  {"id":"krishna-lila","title_bn":"শ্রীকৃষ্ণলীলা","title_hi":"श्रीकृष्ण लीला","title_en":"Shri Krishna Lila","chapters":94,"languages":["bn","hi","en"],"cover":"krishna-lila/cover.jpg","version":1},
+  {"id":"veda","title_bn":"বেদ","title_hi":"वेद","title_en":"Veda","chapters":0,"languages":["bn","hi","en"],"cover":"veda/cover.jpg","version":1},
+  {"id":"upanishad","title_bn":"উপনিষদ","title_hi":"उपनिषद","title_en":"Upanishad","chapters":0,"languages":["bn","hi","en"],"cover":"upanishad/cover.jpg","version":1},
+  {"id":"shiva-purana","title_bn":"শিবপুরাণ","title_hi":"शिव पुराण","title_en":"Shiva Purana","chapters":0,"languages":["bn","hi","en"],"cover":"shiva-purana/cover.jpg","version":1},
+  {"id":"devi-bhagavata","title_bn":"দেবী ভাগবত","title_hi":"देवी भागवत","title_en":"Devi Bhagavatam","chapters":0,"languages":["bn","hi","en"],"cover":"devi-bhagavata/cover.jpg","version":1},
+  {"id":"narada-bhakti-sutra","title_bn":"নারদ ভক্তিসূত্র","title_hi":"नारद भक्ति सूत्र","title_en":"Narada Bhakti Sutra","chapters":0,"languages":["bn","hi","en"],"cover":"narada-bhakti-sutra/cover.jpg","version":1},
+  {"id":"stotra","title_bn":"স্তোত্র","title_hi":"स्तोत्र","title_en":"Stotra","chapters":0,"languages":["bn","hi","en"],"cover":"stotra/cover.jpg","version":1},
+  {"id":"sanatana-dharma","title_bn":"সনাতন ধর্ম","title_hi":"सनातन धर्म","title_en":"Sanatana Dharma","chapters":0,"languages":["bn","hi","en"],"cover":"sanatana-dharma/cover.jpg","version":1},
+  {"id":"avatar","title_bn":"অবতার","title_hi":"अवतार","title_en":"Avatar","chapters":0,"languages":["bn","hi","en"],"cover":"avatar/cover.jpg","version":1},
+  {"id":"mahapurush","title_bn":"মহাপুরুষ","title_hi":"महापुरुष","title_en":"Mahapurush","chapters":0,"languages":["bn","hi","en"],"cover":"mahapurush/cover.jpg","version":1},
+  {"id":"dev-devi","title_bn":"দেব-দেবী","title_hi":"देव-देवी","title_en":"Dev-Devi","chapters":0,"languages":["bn","hi","en"],"cover":"dev-devi/cover.jpg","version":1},
+  {"id":"tirtha","title_bn":"তীর্থ","title_hi":"तीर्थ","title_en":"Tirtha","chapters":0,"languages":["bn","hi","en"],"cover":"tirtha/cover.jpg","version":1},
+  {"id":"nityakarma","title_bn":"নিত্যকর্ম","title_hi":"नित्यकर्म","title_en":"Nityakarma","chapters":0,"languages":["bn","hi","en"],"cover":"nityakarma/cover.jpg","version":1},
+  {"id":"achar-niyam","title_bn":"আচার-নিয়ম","title_hi":"आचार-नियम","title_en":"Achar-Niyam","chapters":0,"languages":["bn","hi","en"],"cover":"achar-niyam/cover.jpg","version":1}
+]
